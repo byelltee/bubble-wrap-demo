@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#F0EEE9" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <title>Bubble Wrap</title>
+    <script type="module" crossorigin src="./assets/index-BC7a4YaH.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-v2ZY8aRz.css">
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+
+    <header id="hud">
+      <span class="wordmark">Bubble Wrap</span>
+      <span class="counter"><i class="dot"></i><span id="count">00</span></span>
+    </header>
+
+    <button id="respawn" class="pill hidden" type="button">Viên mới</button>
+
+    <nav id="modes" aria-label="Chế độ">
+      <button type="button" data-mode="studio">Một viên</button>
+      <button type="button" data-mode="water">Viên nước</button>
+      <button type="button" data-mode="sheet">Tấm 8×11</button>
+    </nav>
+
+    <div id="start" class="overlay">
+      <div class="intro">
+        <span class="wordmark">Bubble Wrap</span>
+        <span class="rule"></span>
+        <p>Ấn giữ viên bóng cho tới khi nó nổ.</p>
+        <button id="start-btn" class="pill" type="button">Bắt đầu</button>
+        <p class="hint">Bật tiếng để có trải nghiệm trọn vẹn</p>
+      </div>
+    </div>
+
+    <div id="done" class="overlay hidden">
+      <div class="intro">
+        <span class="wordmark">Hết tấm</span>
+        <span class="rule"></span>
+        <p id="done-stats"></p>
+        <button id="again-btn" class="pill" type="button">Tấm mới</button>
+      </div>
+    </div>
+
+  </body>
+</html>
